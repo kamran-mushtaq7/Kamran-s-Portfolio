@@ -33,7 +33,7 @@ function Footer() {
               <ul className="space-y-2 text-sm">
                 <li>
                   <a 
-                    href="https://github.com" 
+                    href="https://github.com/kamran-mushtaq7"  target="_blank"
                     target="_blank" 
                     rel="noreferrer" 
                     className="hover:text-[#00A896] transition-colors flex items-center gap-2 group"
@@ -45,7 +45,7 @@ function Footer() {
                 </li>
                 <li>
                   <a 
-                    href="https://linkedin.com" 
+                    href="https://www.linkedin.com/in/kamran-ahmed-43b292281/" target="_blank"
                     target="_blank" 
                     rel="noreferrer" 
                     className="hover:text-[#00A896] transition-colors flex items-center gap-2 group"
@@ -57,7 +57,7 @@ function Footer() {
                 </li>
                 <li>
                   <a 
-                    href="mailto:your-email@example.com" 
+                    href="mailto:mk8671605@example.com" 
                     className="hover:text-[#00A896] transition-colors flex items-center gap-2 group"
                   >
                     {/* Email Icon */}
